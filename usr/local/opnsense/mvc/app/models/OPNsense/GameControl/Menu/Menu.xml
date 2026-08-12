@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<menu>
+    <Services>
+        <GameControl Order="500" Url="/ui/gamecontrol" Value="Escolarapp Game Control" cssClass="fa fa-gamepad fa-fw"/>
+    </Services>
+</menu>

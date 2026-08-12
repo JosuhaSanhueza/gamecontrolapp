@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<acl>
+    <page-services-gamecontrol>
+        <name>Services: Escolarapp Game Manager</name>
+        <patterns>
+            <pattern>ui/gamecontrol/*</pattern>
+            <pattern>api/gamecontrol/*</pattern>
+        </patterns>
+    </page-services-gamecontrol>
+</acl>

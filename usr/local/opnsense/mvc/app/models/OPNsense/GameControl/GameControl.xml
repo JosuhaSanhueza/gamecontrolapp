@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<model>
+    <mount>//OPNsense/GameControl</mount>
+    <description>Escolarapp Game Manager Model</description>
+    <items>
+        <general>
+            <enabled type="BooleanField">
+                <default>1</default>
+                <Required>Y</Required>
+            </enabled>
+        </general>
+        <settings>
+            <adguard_host type="TextField">
+                <default>192.168.12.1</default>
+                <Required>Y</Required>
+            </adguard_host>
+            <adguard_port type="TextField">
+                <default>3000</default>
+                <Required>Y</Required>
+            </adguard_port>
+            <adguard_user type="TextField">
+                <default>admin</default>
+                <Required>N</Required>
+            </adguard_user>
+            <adguard_pass type="TextField">
+                <default></default>
+                <Required>N</Required>
+            </adguard_pass>
+            <blocklist_url type="TextField">
+                <default>https://raw.githubusercontent.com/JosuhaSanhueza/BlockList/refs/heads/main/GamesBlockList.txt</default>
+                <Required>Y</Required>
+            </blocklist_url>
+            <ip_start type="TextField">
+                <default>192.168.12.101</default>
+                <Required>Y</Required>
+            </ip_start>
+            <ip_end type="TextField">
+                <default>192.168.12.145</default>
+                <Required>Y</Required>
+            </ip_end>
+        </settings>
+    </items>
+</model>
